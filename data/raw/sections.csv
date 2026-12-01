@@ -1,0 +1,10 @@
+section_id,program,group_type,strength,covers
+TY9,TY B.Tech CSE (AI&A) Div 9,Class,66,TY9
+TY9-A,TY B.Tech CSE (AI&A) Div 9,Lab batch A,33,TY9
+TY9-B,TY B.Tech CSE (AI&A) Div 9,Lab batch B,33,TY9
+TY10,TY B.Tech CSE (AI&A) Div 10,Class,64,TY10
+TY10-A,TY B.Tech CSE (AI&A) Div 10,Lab batch A,32,TY10
+TY10-B,TY B.Tech CSE (AI&A) Div 10,Lab batch B,32,TY10
+PE-DAA,Program Elective I (Div 9 + 10),Elective group,44,TY9|TY10
+PE-IOT,Program Elective I (Div 9 + 10),Elective group,46,TY9|TY10
+PE-ASD,Program Elective I (Div 9 + 10),Elective group,40,TY9|TY10

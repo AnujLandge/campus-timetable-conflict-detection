@@ -1,0 +1,54 @@
+class_id,date,day,start_time,end_time,course,section,faculty_id,room_id,student_count
+C001,2026-12-07,Monday,8:45,09:40,Machine Learning,TY9,AND,S115,66
+C002,2026-12-07,Monday,09:40,10:35,Aptitude & Professional Skills,TY9,VKI,S115,66
+C003,2026-12-07,Monday,10:50,12:40,Data Mining & Analytics Lab,TY9-A,SNK,S617,33
+C004,2026-12-07,Monday,10:50,12:40,Data Engineering & Visualization Lab,TY9-B,MGK,N613,33
+C005,2026-12-07,Monday,13:40,14:35,Data Mining & Analytics,TY9,SNK,s-115,66
+C006,2026-12-07,Monday,14:35,15:30,Aptitude & Professional Skills,TY9,VKI,S115,66
+C007,2026-12-08,tuesday,08:45,09:40,Machine Learning,TY9,AND,S115,66
+C008,2026-12-08,Tuesday,09:40,10:35,Design & Analysis of Algorithms,PE-DAA,PRJ,N609,44
+C009,2026-12-08,Tuesday,09:40,10:35,Internet of Things,PE-IOT,NKR,N607,46
+C010,2026-12-08,Tuesday,09:40,10:35,Agile Software Development,PE-ASD,MGK,S403,40
+C011,2026-12-08,Tuesday,10:50,11:45,Data Mining & Analytics,TY9,SNK,S115,66
+C011,2026-12-08,Tuesday,10:50,11:45,Data Mining & Analytics,TY9,SNK,S115,66
+C012,2026-12-08,Tuesday,11:45,12:40,Machine Learning,TY9,AND,S115,66
+C013,2026-12-08,Tuesday,13:40,15:30,Data Engineering & Visualization Lab,TY9-A,MGK,N613,33
+C014,2026-12-09,Wednesday,09:40,10:35,Data Mining & Analytics,TY9,SNK,S115,66
+C015,2026-12-09,Wednesday,10:50,11:45,Machine Learning,TY9,AND,S115,66
+C016,2026-12-09,Wednesday,11:45,12:40,Machine Learning,TY9,AND,S115,66
+C017,2026-12-09,Wednesday,13:40,15:30,Data Engineering & Visualization Lab,TY9-A,MGK,N 613,33
+C018,2026-12-09,Wednesday,13:40,15:30,Machine Learning Lab,TY9-B,RHS,N511,33
+C019,2026-12-10,Thursday,08:45,10:35,Data Engineering & Visualization Lab,TY9-B,MGK,N613,33
+C020,2026-12-10,Thursday,10:50,11:45,Design & Analysis of Algorithms,PE-DAA,PRJ,N609,44
+C021,2026-12-10,Thursday,10:50,11:45,Internet of Things,PE-IOT,NKR,N607,46
+C022,2026-12-10,Thursday,10:50,11:45,Agile Software Development,PE-ASD,MGK,S403,40
+C023,2026-12-10,Thursday,11:45,12:40,Aptitude & Professional Skills,TY9,,S115,66
+C024,2026-12-10,Thursday,13:40,14:35,Machine Learning,TY9,AND,S115,660
+C025,2026-12-10,Thursday,14:35,15:30,Data Mining & Analytics,TY9,SNK,S115,66
+C026,2026-12-11,Friday,08:45,10:35,Machine Learning Lab,TY9-A,AND,S609,33
+C027,2026-12-11,Friday,08:45,10:35,Data Mining & Analytics Lab,TY9-B,SNK,S617,33
+C028,2026-12-11,Friday,10:50,12:40,Design & Analysis of Algorithms,PE-DAA,PRJ,N609,44
+C029,2026-12-11,Friday,10:50,12:40,Internet of Things,PE-IOT,NKR,N607,46
+C030,2026-12-11,Friday,10:50,12:40,Agile Software Development,PE-ASD,MGK,S403,40
+C031,2026-12-11,Friday,13:40,15:30,Foreign Language (German),TY9,CLF,S115,abc
+C032,2026-12-07,Monday,08:45,09:40,Data Mining & Analytics,TY10,SNK,S116,64
+C033,2026-12-07,Monday,09:40,10:35,Machine Learning,TY10,AND,S116,64
+C034,2026-12-07,Monday,13:40,15:30,Data Engineering & Visualization Lab,TY10-A,MGK,N613,32
+C035,2026-12-07,Monday,13:40,15:30,Machine Learning Lab,TY10-B,RHS,N511,32
+C036,2026-12-08,Tuesday,08:45,09:40,Aptitude & Professional Skills,TY10,VKI,S403,
+C037,2026-12-08,Tuesday,10:50,12:40,Data Mining & Analytics Lab,TY10-A,SNK,S617,32
+C038,2026-12-08,Tuesday,10:50,12:40,Data Engineering & Visualization Lab,TY10-B,MGK,N613,32
+C039,2026-12-08,Tuesday,13:40,14:35,Machine Learning,TY10,AND,S116,64
+C040,2026-12-09,Wednesday,08:45,09:40,Data Mining & Analytics,TY10,SNK,S116,64
+C041,2026-12-09,Wednesday,09:40,10:35,Machine Learning,TY10,AND,S115,64
+C042,2026-12-09,Wednesday,13:40,14:35,Aptitude & Professional Skills,TY10,VKI,S116,64
+C043,2026-12-09,Wednesday,14:35,15:30,Foreign Language (German),TY10,CLF,S116,64
+C044,2026-12-10,Thursday,08:45,10:35,Machine Learning Lab,TY10-A,RHS,n511,32
+C045,2026-12-10,Thursday,08:45,10:35,Data Mining & Analytics Lab,TY10-B,SNK,S617,32
+C046,2026-12-10,Thursday,13:40,15:30,Data Engineering & Visualization Lab,TY10-A,MGK,N613,32
+C047,2026-12-10,Thursday,14:35,15:30,Aptitude & Professional Skills,TY10,VKI,S116,64
+C048,2026-12-11,Friday,08:45,09:40,Data Mining & Analytics,TY10,SNK,S116,64
+C049,2026-12-11,Friday,13:40,15:30,Data Mining & Analytics Lab,TY10-A,SNK,S617,32
+C050,2026-12-11,Friday,13:40,15:30,Data Engineering & Visualization Lab,TY10-B,MGK,N613,32
+C051,2026-12-11,Friday,16:35,15:40,Remedial Lecture,TY10,AND,S116,64
+C052,2026-12-09,Wednesday,15:40,16:35,Mentor Meeting,TY9,SNK,S999,66

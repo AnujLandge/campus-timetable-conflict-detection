@@ -1,0 +1,14 @@
+check,before,after
+Total records,53,50
+Exact duplicate rows,1,0
+Duplicate class IDs,1,0
+Missing values (all columns),2,1
+Missing faculty ID,1,1
+Missing / non-numeric student count,2,0
+Non-standard room codes,3,0
+Unknown rooms (not in room master),4,0
+Non-standard time format,1,0
+End time before start time,1,0
+Inconsistent day names,1,0
+Student-count outliers (IQR),1,0
+Quality score (%),66.0,96.0

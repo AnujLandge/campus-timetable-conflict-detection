@@ -1,0 +1,55 @@
+{
+  "source": "campus-room-booking-api (saved mock response)",
+  "fetched_at": "2026-12-06T18:00:00",
+  "changes": [
+    {
+      "change_id": "BC01",
+      "class_id": "C033",
+      "change_type": "ROOM_CHANGE",
+      "new_room_id": "S201",
+      "changed_at": "2026-12-05T10:00:00"
+    },
+    {
+      "change_id": "BC02",
+      "class_id": "C039",
+      "change_type": "ROOM_CHANGE",
+      "new_room_id": "n-613",
+      "changed_at": "2026-12-05T11:30:00"
+    },
+    {
+      "change_id": "BC03",
+      "class_id": "C035",
+      "change_type": "CANCEL",
+      "changed_at": "2026-12-05T12:00:00"
+    },
+    {
+      "change_id": "BC04",
+      "class_id": "C043",
+      "change_type": "RESCHEDULE",
+      "new_start_time": "15:40",
+      "new_end_time": "16:35",
+      "changed_at": "2026-12-05T13:15:00"
+    },
+    {
+      "change_id": "BC04",
+      "class_id": "C043",
+      "change_type": "RESCHEDULE",
+      "new_start_time": "15:40",
+      "new_end_time": "16:35",
+      "changed_at": "2026-12-05T13:15:00"
+    },
+    {
+      "change_id": "BC05",
+      "class_id": "C099",
+      "change_type": "CANCEL",
+      "changed_at": "2026-12-05T14:00:00"
+    },
+    {
+      "change_id": "BC06",
+      "class_id": "c048",
+      "change_type": "ROOM_CHANGE",
+      "new_room_id": "s-201",
+      "changed_at": "2026-12-05T15:45:00"
+    }
+  ]
+}

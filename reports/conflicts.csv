@@ -1,0 +1,11 @@
+conflict_type,resource,date,class_a,class_b,detail
+CAPACITY_EXCEEDED,N607,2026-12-08,C009,,"46 students in Classroom 607 (capacity 40, short by 6)"
+CAPACITY_EXCEEDED,S403,2026-12-08,C036,,"64 students in Classroom 403 (capacity 40, short by 24)"
+CAPACITY_EXCEEDED,N613,2026-12-08,C039,,"64 students in Data Engineering Lab (capacity 36, short by 28)"
+CAPACITY_EXCEEDED,N607,2026-12-10,C021,,"46 students in Classroom 607 (capacity 40, short by 6)"
+CAPACITY_EXCEEDED,N607,2026-12-11,C029,,"46 students in Classroom 607 (capacity 40, short by 6)"
+FACULTY_CLASH,SNK,2026-12-08,C011,C037,Data Mining & Analytics 10:50-11:45  vs  Data Mining & Analytics Lab 10:50-12:40
+FACULTY_CLASH,SNK,2026-12-11,C027,C048,Data Mining & Analytics Lab 08:45-10:35  vs  Data Mining & Analytics 08:45-09:40
+ROOM_CLASH,N613,2026-12-08,C013,C039,Data Engineering & Visualization Lab 13:40-15:30  vs  Machine Learning 13:40-14:35
+ROOM_CLASH,S115,2026-12-09,C014,C041,Data Mining & Analytics 09:40-10:35  vs  Machine Learning 09:40-10:35
+SECTION_CLASH,TY10,2026-12-10,C046,C047,TY10-A Data Engineering & Visualization Lab 13:40-15:30  vs  TY10 Aptitude & Professional Skills 14:35-15:30

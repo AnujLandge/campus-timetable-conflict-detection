@@ -1,0 +1,7 @@
+change_id,class_id,change_type,new_room_id,changed_at,new_start_time,new_end_time,applied,note
+BC01,C033,ROOM_CHANGE,S201,2026-12-05T10:00:00,,,1,applied
+BC02,C039,ROOM_CHANGE,N613,2026-12-05T11:30:00,,,1,applied
+BC03,C035,CANCEL,,2026-12-05T12:00:00,,,1,applied
+BC04,C043,RESCHEDULE,,2026-12-05T13:15:00,15:40,16:35,1,applied
+BC05,C099,CANCEL,,2026-12-05T14:00:00,,,0,class not found
+BC06,C048,ROOM_CHANGE,S201,2026-12-05T15:45:00,,,1,applied

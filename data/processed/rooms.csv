@@ -1,0 +1,11 @@
+room_id,room_name,capacity,building
+S115,Classroom 115,70,South Wing
+S116,Classroom 116,70,South Wing
+S201,Seminar Hall,120,South Wing
+S403,Classroom 403,40,South Wing
+S609,ML Lab,36,South Wing
+S617,Data Lab,36,South Wing
+N511,AI Lab,36,North Wing
+N607,Classroom 607,40,North Wing
+N609,Classroom 609,48,North Wing
+N613,Data Engineering Lab,36,North Wing
